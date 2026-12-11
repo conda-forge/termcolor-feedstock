@@ -9,6 +9,8 @@ Package license: MIT
 
 Summary: ANSI color formatting for output in terminal
 
+Development: https://github.com/termcolor/termcolor
+
 Current build status
 ====================
 
